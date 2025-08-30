@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Ruangan E101</title>
+  <link rel="stylesheet" href="E101BookingStyle.css">
+</head>
+<body>
+  <header class="header">
+    <a href="E101.html" class="back-btn">
+      <img src="/Assets/Go Back.png" alt="Back">
+    </a>
+    <h1>Ruangan E101</h1>
+  </header>
+
+  <main class="page">
+    <form id="bookingForm" class="form-card">
+      <input type="text" id="matkul" placeholder="Mata Kuliah" required>
+      
+      <!-- Jam mulai & selesai -->
+      <input type="time" id="startTime" required>
+      <input type="time" id="endTime" required>
+      
+      <input type="text" id="dosen" placeholder="Nama Dosen" required>
+      <input type="text" id="kelas" placeholder="Kelas" required>
+      <input type="text" id="angkatan" placeholder="Angkatan" required>
+      
+      <button type="submit" class="btn-large">Booking Now!</button>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const bookingData = {
+        matkul: document.getElementById("matkul").value,
+        dosen: document.getElementById("dosen").value,
+        kelas: document.getElementById("kelas").value,
+        angkatan: document.getElementById("angkatan").value,
+        start: document.getElementById("startTime").value,
+        end: document.getElementById("endTime").value,
+        room: "E101"
+      };
+
+      // Simpan ke localStorage
+      let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+      bookings.push(bookingData);
+      localStorage.setItem("bookings", JSON.stringify(bookings));
+
+      // Pindah ke halaman riwayat
+      window.location.href = "RoomBooking.html";
+    });
+  </script>
+</body>
+</html>

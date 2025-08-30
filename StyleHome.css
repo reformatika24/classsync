@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  padding: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  color: #4a7dff;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo {
+  height: 30px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.notif-btn {
+  background: #4a7dff;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notif-btn img {
+  width: 18px;
+}
+
+.profile {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.search-bar {
+  background: #4a7dff;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  padding: 6px ;
+
+}
+
+.search-bar img {
+    width: 40px;
+    padding: 5px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 20px 0;
+  box-shadow: 0 9px 6px rgba(0,0,0,0.1);
+  display: flex;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.dots img {
+  height: 7px;
+}
+  
+.explore {
+  padding: 16px;
+}
+
+.explore h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.explore .card {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important; /* paksa ke kiri */
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  text-decoration: none;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.explore .card img {
+  width: 30px;
+  height: 30px;
+}
+
+.explore .card span {
+  font-weight: bold;
+  font-size: 14px;
+  color: #000;
+  text-align: left !important;  /* paksa teks ke kiri */
+}
+
+.explore .card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.navbar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4a7dff;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-around;
+  width: 90%;
+  padding: 10px;
+}
+
+.search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 5;
+}
+
+.search-dropdown {
+  position: absolute;
+  top: 130px;
+  left: 10px;
+  right: 10px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  display: none;
+  z-index: 11; 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.search-item {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background: #f0f0f0;
+}
+
+.search-bar {
+  position: relative;
+  z-index: 10;
+}
+
+.result-card {
+  margin: 15px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  text-decoration: none;
+}
+
+.see-btn {
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 5px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: auto;
+  display: flex;
+}
+
+.see-btn:hover {
+  background: #3752c4;
+}
+
+

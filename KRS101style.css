@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  font-family: "Inter", sans-serif;
+  box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+
+header {
+  display: flex;
+  align-items: center;
+  background: #4a7dff;
+  color: white;
+  padding: 20px 16px;
+}
+
+header h1 {
+  flex: 1;
+  text-align: center;
+  font-size: 18px;
+  margin: 0;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-btn img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1); /* jadi putih */
+}
+
+
+/* APP BAR */
+.appbar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:#4a7dff;
+  color:#fff;
+  padding:12px 16px;
+  position:sticky;
+  top:0;
+  z-index:10
+}
+
+.appbar h1{
+    font-size:18px;
+    font-weight:600
+}
+.back-btn{
+    background:transparent;
+    border:0;
+    color:#fff;
+    font-size:20px;
+    cursor:pointer
+}
+
+/* LAYOUT */
+body{
+    font-family:Inter,Arial,system-ui;
+    background:#f5f6fb;
+    color:#222
+}
+.container{
+  width:100%;
+  max-width:720px;
+  margin:16px auto;
+  padding:0 14px
+}
+
+/* FORM */
+.day-section{
+  background:#fff;
+  border-radius:14px;
+  padding:14px 14px 10px;
+  margin-bottom:12px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08)
+}
+
+.day-section h2{
+  font-size:14px;
+  font-weight:700;
+  color:#333;
+  margin-bottom:8px;
+  padding-bottom:6px;
+  border-bottom:1px solid #e8e8ef
+}
+
+.day-section input{
+  width:100%;
+  padding:10px 12px;
+  margin-top:8px;
+  border-radius:10px;
+  border:1px solid #d8dbe7;
+  outline:none;
+  font-size:14px;
+  background:#fafbff
+}
+
+.day-section input:focus{
+    border-color:#4a7dff;
+    background:#fff
+}
+
+.primary-btn{
+  width:100%;
+  padding:12px 14px;
+  border:0;border-radius:14px;
+  background:#4a7dff;
+  color:#fff;
+  font-weight:600;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 6px 14px rgba(79,109,255,.25);
+  margin-top:6px
+}
+
+.primary-btn:active{
+    transform:translateY(1px)
+}
+
+.link{
+    display:block;
+    text-align:center;
+    margin:14px 0 4px;
+    color:#4a7dff
+}
+
+/* SECTION TITLE (Today, Senin, ...) */
+.section-title{
+  margin:18px 2px 10px;
+  font-size:13px;
+  font-weight:700;
+  color:#7a7f9a;
+  letter-spacing:.4px
+}
+
+/* CARD SCHEDULE */
+.card{
+  position:relative;
+  background:#fff;
+  border-radius:14px;
+  padding:14px 16px;
+  margin-bottom:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,.08)
+}
+
+.card h3{font-size:15px;
+    font-weight:800;
+    margin-bottom:4px
+}
+
+.card .sub{font-size:13px;
+    color:#333;
+    margin:2px 0
+}
+.card .muted{
+    font-size:12px;
+    color:#6b7280;
+    margin-top:2px
+}
+.badge{
+  position:absolute;
+  top:12px;
+  right:14px;
+  font-size:12px;
+  font-weight:800;
+}
+
+.badge.finished{color:#11a26b}
+.badge.terisi{color:#e53935}
+.badge.pending{color:#ff9800}
+
+.countdown{
+    margin-top:8px;
+    font-weight:800
+}
+
+/* DESKTOP TWEAK */
+@media (min-width:900px){
+  .container{max-width:900px}
+}

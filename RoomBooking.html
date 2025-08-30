@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Booking</title>
+  <link rel="stylesheet" href="RoomBookingStyle.css">
+</head>
+<body>
+  <header class="header">
+    <a href="homePage.html" class="back-btn">
+    <img src="Assets/Go Back.png" alt="Back">
+    </a>
+    <h1>Room Booking</h1>
+
+  </header>
+
+  <main class="page">
+    <section id="bookingList"></section>
+  </main>
+
+  <!-- Modal Konfirmasi -->
+<div id="confirmModal" class="modal">
+  <div class="modal-content">
+    <h3>Warning!</h3>
+    <p>If you press clear room it will clear today's schedule, are you sure?</p>
+    <div class="modal-buttons">
+      <button id="cancelBtn" class="btn-cancel">No</button>
+      <button id="confirmBtn" class="btn-confirm">Yes</button>
+    </div>
+  </div>
+</div>
+
+
+  <script src="ScriptRoomBooking.js"></script>
+</body>
+</html>

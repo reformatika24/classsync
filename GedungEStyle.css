@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Header search bar */
+header {
+  background: #f5f6fa;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.home-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #4a7dff;   /* bundel background biru */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.2s;
+}
+
+.home-btn:hover {
+  background: #4a7dff;   /* sedikit lebih gelap saat hover */
+}
+
+.home-icon {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1); /* bikin ikon putih */
+}
+
+/* Search input */
+.search-bar input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 3px solid #4a7dff; /* outline biru tebal */
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+  transition: 0.2s;
+}
+
+.search-bar input:focus {
+  border-color: #4a7dff;
+}
+
+
+.home-icon {
+  width: 22px;
+  height: 22px;
+}
+
+main {
+  padding: 16px;
+}
+
+.section-title {
+  margin: 16px 0 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.badge {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.badge.red {
+  color: #e53935;
+}
+
+.badge.green {
+  color: #43a047;
+}
+
+.card-body {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.btn-detail {
+  background: #4a7dff;
+  border: none;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.btn-detail:hover {
+  background: #4a7dff;
+}
